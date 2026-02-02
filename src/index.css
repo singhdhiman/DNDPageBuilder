@@ -1,0 +1,29 @@
+/* Make resize handles BIG and visible */
+
+.react-resizable-handle {
+  background: rgba(59, 130, 246, 0.9);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  z-index: 30;
+}
+
+.react-resizable-handle-se {
+  bottom: 4px;
+  right: 4px;
+  cursor: se-resize;
+}
+
+.react-resizable-handle-e {
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: e-resize;
+}
+
+.react-resizable-handle-s {
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  cursor: s-resize;
+}
